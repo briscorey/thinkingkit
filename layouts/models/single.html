@@ -69,6 +69,8 @@
         {{ with .Params.tags }}<div class="tags"><h4>Key thinkers &amp; ideas</h4>{{ range . }}<span class="card-tag pill--ghost">{{ . }}</span>{{ end }}</div>{{ end }}
       </div>
 
+      {{ with index site.Data.diagrams .File.ContentBaseName }}{{ partial "diagram.html" (dict "d" . "i" $i) }}{{ end }}
+
       <div class="prose">
         {{ .Content }}
       </div>
