@@ -602,7 +602,6 @@ code { background: var(--cream-2); padding: 0.1em 0.35em; border-radius: 6px; }
 }
 @media print {
   .site-nav, .site-footer, .toc, .apply, .practice, .prevnext, .search-overlay { display: none !important; }
-  .page-hero { background: none !important; }
 }
 
 /* ---------- Polish ---------- */
@@ -730,3 +729,43 @@ code { background: var(--cream-2); padding: 0.1em 0.35em; border-radius: 6px; }
 .vs-duo { display: grid; grid-template-columns: 1fr auto 1fr; gap: var(--space-md); align-items: center; margin-bottom: var(--space-2xl); }
 .vs-duo-badge { width: 60px; height: 60px; display: grid; place-items: center; font: 800 1.3rem var(--font-display); background: var(--yellow); border: var(--stroke); border-radius: 50%; transform: rotate(-8deg); box-shadow: 3px 3px 0 var(--ink); }
 @media (max-width: 640px) { .vs-duo { grid-template-columns: 1fr; } .vs-duo-badge { justify-self: center; } }
+
+/* ---------- Printable model cards ---------- */
+.print-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-lg); }
+.pcard { display: flex; flex-direction: column; background: var(--paper); border: var(--stroke); border-radius: 18px; overflow: hidden; box-shadow: var(--pop); break-inside: avoid; }
+.pcard header { display: flex; gap: 12px; align-items: center; padding: 12px 14px; background: var(--hue); border-bottom: var(--stroke); }
+.pcard-glyph { flex: none; width: 58px; height: 58px; border: 2px solid var(--ink); border-radius: 14px; overflow: hidden; }
+.pcard header span { font: 600 0.66rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; }
+.pcard h3 { margin: 2px 0 0; font-size: 1.25rem; line-height: 1.1; }
+.pcard p { margin: 0; padding: 10px 14px 0; font-size: 0.9rem; line-height: 1.45; color: var(--ink); }
+.pcard-one { font-weight: 600; }
+.pcard p b { display: block; font: 600 0.66rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); }
+.pcard-q { font-style: italic; }
+.pcard footer { margin-top: auto; padding: 10px 14px; font: 600 0.62rem var(--font-mono); color: var(--ink-3); }
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body { background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page-hero:has(+ .cards-page), .cards-intro { display: none !important; }
+  .page-hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page-hero-inner { padding: 8mm 6mm !important; grid-template-columns: 1fr !important; }
+  .page-hero .hero-glyph { display: none !important; }
+  .page-hero h1 { font-size: 26pt !important; }
+  .prose .btn, .page-hero .crumbs { display: none !important; }
+  .prose h2, .prose h3 { break-after: avoid; }
+  .prose p, .prose li { orphans: 3; widows: 3; }
+  .article-wrap { padding-top: 6mm !important; }
+  .pcard p { font-size: 8.6pt; padding-top: 6px; }
+  .pcard header { padding: 8px 12px; }
+  .cards-page { padding: 0 !important; }
+  .cards-page .wrapper { padding: 0; max-width: none; }
+  .print-cards { grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .pcard { height: 86mm; box-shadow: none; overflow: hidden; }
+  .print-cards .pcard:nth-child(6n) { break-after: page; }
+  .js .animate-in { opacity: 1 !important; transform: none !important; }
+  .dgm, .glance, .apply-grid div, .pcard header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+.tool-prose [id$="-app"] td input, .tool-prose [id$="-app"] th input, .tool-prose [id$="-app"] td select {
+  border-width: 1.5px !important; border-radius: 8px !important; box-shadow: none !important; padding: 0.3rem 0.5rem !important; font-size: 0.92rem !important;
+}
+.tool-prose [id$="-app"] [onclick][style*="border"]:not(.btn):not(input) { transition: transform var(--transition-fast), box-shadow var(--transition-fast); }
+.tool-prose [id$="-app"] div[onclick][style*="border"]:hover { transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--ink); border-color: var(--ink) !important; }

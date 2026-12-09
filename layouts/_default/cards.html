@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{- $models := where .Site.RegularPages "Section" "models" }}
+{{- $ordered := (where $models "Params.difficulty" "Foundation") | append (where $models "Params.difficulty" "Intermediate") | append (where $models "Params.difficulty" "Advanced") }}
+{{ partial "page-hero.html" (dict "page" . "i" 9 "glyph" true) }}
+<section class="section cards-page" style="padding-top:var(--space-2xl)">
+  <div class="wrapper">
+    <div class="prose cards-intro" style="margin:0 auto var(--space-xl)">
+      {{ .Content }}
+      <p><a class="btn btn-primary" href="/downloads/thinkingkit-model-cards.pdf" download>Download all {{ len $models }} cards (PDF)</a> <button class="btn btn-secondary" type="button" onclick="window.print()">Print this page</button></p>
+    </div>
+    <div class="print-cards">
+      {{- range $ordered }}
+      {{- $i := partial "color-index.html" . }}{{ $c := index site.Data.tk.palette $i }}
+      <article class="pcard" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+        <header>
+          <div class="pcard-glyph">{{ partial "glyph.html" (dict "seed" .Title "i" (mod (add $i 5) 10)) }}</div>
+          <div>
+            <span>{{ index (.Params.disciplines | default (slice "General Thinking")) 0 }} · {{ .Params.difficulty }}</span>
+            <h3>{{ .Title }}</h3>
+          </div>
+        </header>
+        <p class="pcard-one">{{ .Params.one_liner }}</p>
+        {{ with .Params.question_hook }}<p class="pcard-q"><b>Ask yourself</b>{{ . }}</p>{{ end }}
+        {{ with .Params.usecases }}<p class="pcard-use"><b>Use it for</b>{{ delimit . ", " " and " }}</p>{{ end }}
+        <footer>thinkingkit.org/models/{{ .File.ContentBaseName }}</footer>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{ end }}
