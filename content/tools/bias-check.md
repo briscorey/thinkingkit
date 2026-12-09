@@ -8,7 +8,7 @@ time_estimate: "3–5 minutes"
 
 <div id="bias-check-app"></div>
 
-<script src="/js/tools/bias-check.js"></script>
+<script src="/js/tools/bias-check.js?v=3"></script>
 
 ## Why this works
 

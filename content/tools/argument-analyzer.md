@@ -7,7 +7,7 @@ time_estimate: "3–6 minutes"
 ---
 
 <div id="argument-app"></div>
-<script src="/js/tools/argument-analyzer.js"></script>
+<script src="/js/tools/argument-analyzer.js?v=3"></script>
 
 ## How to use it
 

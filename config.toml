@@ -11,6 +11,11 @@ enableGitInfo = true
   description = "Better tools for better thinking. A free, interactive library of mental models, decision frameworks, and thinking tools."
   author = "Corey Zocchi"
   tagline = "Better tools for better thinking"
+  # Cloudflare Web Analytics: paste the site token from the Cloudflare dashboard
+  # (Analytics & Logs > Web Analytics > thinkingkit.org). Empty = no analytics script.
+  cfAnalyticsToken = ""
+  # Buttondown newsletter username (buttondown.com/<this>)
+  buttondown = "thinkingkit"
 
 [taxonomies]
   discipline = "disciplines"

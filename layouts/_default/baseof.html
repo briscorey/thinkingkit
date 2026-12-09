@@ -14,7 +14,15 @@
   <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:site_name" content="ThinkingKit">
+  {{- $ogKey := replace (strings.Trim .RelPermalink "/") "/" "--" }}
+  {{- $og := "/og/default.jpg" }}
+  {{- if and $ogKey (fileExists (printf "static/og/%s.jpg" $ogKey)) }}{{ $og = printf "/og/%s.jpg" $ogKey }}{{ end }}
+  <meta property="og:image" content="{{ absURL $og }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ .Title }} — ThinkingKit">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ absURL $og }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -151,7 +159,7 @@
   <script>
     if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/sw.js').catch(function () {}); }
   </script>
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": ""}'></script>
+  {{ with .Site.Params.cfAnalyticsToken }}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>{{ end }}
   {{ block "scripts" . }}{{ end }}
 </body>
 </html>

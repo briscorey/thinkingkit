@@ -7,8 +7,8 @@ time_estimate: "2–3 minutes"
 ---
 
 <div id="matcher-app"></div>
-<script src="/js/models-data.js"></script>
-<script src="/js/tools/toolkit-matcher.js"></script>
+<script src="/js/models-data.js?v=3"></script>
+<script src="/js/tools/toolkit-matcher.js?v=3"></script>
 
 ## How it works
 

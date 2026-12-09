@@ -8,7 +8,7 @@ time_estimate: "5–10 minutes"
 
 <div id="decision-matrix-app"></div>
 
-<script src="/js/tools/decision-matrix.js"></script>
+<script src="/js/tools/decision-matrix.js?v=3"></script>
 
 ## How to use it
 

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+{{- $css := resources.Get "css/main.css" | minify }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<style>
+  body { margin: 0; background: #fff; }
+  .og { width: 1200px; height: 630px; position: relative; overflow: hidden; background: var(--hue); border-bottom: 0; display: grid; grid-template-columns: 1fr 430px; align-items: center; }
+  .og::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(rgba(28,20,51,0.16) 2px, transparent 2.2px); background-size: 28px 28px; }
+  .og-main { position: relative; padding: 0 0 0 72px; }
+  .og-kicker { display: inline-block; font: 600 22px var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; background: #fff; border: 3px solid var(--ink); border-radius: 999px; padding: 8px 20px; }
+  .og h1 { font-size: 92px; line-height: 0.98; margin: 26px 0 22px; letter-spacing: -0.04em; }
+  .og h1.long { font-size: 70px; }
+  .og p { font-size: 30px; line-height: 1.3; color: var(--ink); margin: 0; font-weight: 500; max-width: 640px; }
+  .og-art { position: relative; width: 360px; height: 360px; border: 5px solid var(--ink); border-radius: 64px; overflow: hidden; box-shadow: 14px 14px 0 var(--ink); transform: rotate(6deg); }
+  .og-brand { position: absolute; left: 72px; bottom: 40px; display: flex; align-items: center; gap: 14px; font: 800 34px var(--font-display); color: var(--ink); }
+  .og-brand svg { width: 54px; height: 54px; }
+  .og-bar { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: var(--rainbow); }
+</style></head><body>
+{{- define "ogcard" }}
+  {{- $p := .p }}{{ $c := index site.Data.tk.palette .i }}
+  {{- $desc := $p.Params.one_liner | default $p.Params.description | default site.Params.description }}
+  <section class="og" data-og="{{ .key }}" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+    <div class="og-bar"></div>
+    <div class="og-main">
+      <span class="og-kicker">{{ .kicker }}</span>
+      <h1 class="{{ if gt (len $p.Title) 24 }}long{{ end }}">{{ if $p.IsHome }}Think better. Decide clearly.{{ else }}{{ $p.Title }}{{ end }}</h1>
+      <p>{{ $desc | truncate 120 }}</p>
+    </div>
+    <div class="og-art">{{ partial "glyph.html" (dict "seed" $p.Title "i" (mod (add .i 5) 10)) }}</div>
+    <div class="og-brand">{{ partial "logo.html" . }}thinkingkit.org</div>
+  </section>
+{{- end }}
+{{ template "ogcard" (dict "p" . "i" 7 "key" "default" "kicker" "Free mental models & thinking tools") }}
+{{ range .Site.RegularPages }}
+  {{- $i := partial "color-index.html" . }}
+  {{- $kicker := "ThinkingKit" }}
+  {{- if eq .Section "models" }}{{ $kicker = printf "Mental model · %s" (index (.Params.disciplines | default (slice "General Thinking")) 0) }}
+  {{- else if eq .Section "tools" }}{{ $i = mod (add .Weight 12) 10 }}{{ $kicker = "Interactive thinking tool" }}
+  {{- else if eq .Section "compare" }}{{ $i = 2 }}{{ $kicker = "Model comparison" }}
+  {{- else if eq .Section "learn" }}{{ $i = 6 }}{{ $kicker = "Learning path" }}
+  {{- else if eq .Section "guides" }}{{ $i = 5 }}{{ $kicker = "Guide" }}
+  {{- else if eq .Section "educators" }}{{ $i = 4 }}{{ $kicker = "For educators" }}{{ end }}
+  {{ template "ogcard" (dict "p" . "i" $i "key" (strings.TrimSuffix "/" (strings.TrimPrefix "/" .RelPermalink)) "kicker" $kicker) }}
+{{ end }}
+</body></html>

@@ -8,7 +8,7 @@ time_estimate: "5–8 minutes"
 
 <div id="premortem-app"></div>
 
-<script src="/js/tools/pre-mortem.js"></script>
+<script src="/js/tools/pre-mortem.js?v=3"></script>
 
 ## How to use it
 

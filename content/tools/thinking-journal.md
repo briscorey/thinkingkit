@@ -7,8 +7,8 @@ time_estimate: "2–5 minutes per entry"
 ---
 
 <div id="journal-app"></div>
-<script src="/js/models-data.js"></script>
-<script src="/js/tools/thinking-journal.js"></script>
+<script src="/js/models-data.js?v=3"></script>
+<script src="/js/tools/thinking-journal.js?v=3"></script>
 
 ## Why keep a thinking journal
 

@@ -7,7 +7,7 @@ time_estimate: "3–5 minutes"
 ---
 
 <div id="calibration-app"></div>
-<script src="/js/tools/calibration-trainer.js"></script>
+<script src="/js/tools/calibration-trainer.js?v=3"></script>
 
 ## Why calibration matters
 

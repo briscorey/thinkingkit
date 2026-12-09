@@ -1,0 +1,8 @@
+# Used only by scripts/make-og-images.py (hugo --environment og) to render share-image cards.
+[outputFormats.OGCARDS]
+  mediaType = "text/html"
+  baseName = "og-cards"
+  isHTML = true
+  notAlternative = true
+[outputs]
+  home = ["HTML", "RSS", "OGCARDS"]

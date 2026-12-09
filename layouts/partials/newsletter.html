@@ -4,7 +4,7 @@
     <h2>One mental model in your inbox each week</h2>
     <p>A model, a real-world example and one small exercise to practise it. Free, no spam, unsubscribe any time.</p>
   </div>
-  <form action="https://buttondown.com/api/emails/embed-subscribe/thinkingkit" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/thinkingkit', 'popupwindow')">
+  <form action="https://buttondown.com/api/emails/embed-subscribe/{{ site.Params.buttondown }}" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/{{ site.Params.buttondown }}', 'popupwindow')">
     <label class="sr-only" for="nl-email">Email address</label>
     <input id="nl-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
     <button type="submit" class="btn">Subscribe — it's free</button>

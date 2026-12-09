@@ -7,7 +7,7 @@ time_estimate: "5–8 minutes"
 ---
 
 <div id="inversion-app"></div>
-<script src="/js/tools/inversion-workshop.js"></script>
+<script src="/js/tools/inversion-workshop.js?v=3"></script>
 
 ## The model behind the tool
 

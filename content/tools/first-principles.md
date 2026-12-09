@@ -7,7 +7,7 @@ time_estimate: "5–10 minutes"
 ---
 
 <div id="fpt-app"></div>
-<script src="/js/tools/first-principles.js"></script>
+<script src="/js/tools/first-principles.js?v=3"></script>
 
 ## The model behind the tool
 

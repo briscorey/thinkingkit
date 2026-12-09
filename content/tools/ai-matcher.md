@@ -7,8 +7,8 @@ time_estimate: "1–2 minutes"
 ---
 
 <div id="ai-matcher-app"></div>
-<script src="/js/models-data.js"></script>
-<script src="/js/tools/ai-matcher.js"></script>
+<script src="/js/models-data.js?v=3"></script>
+<script src="/js/tools/ai-matcher.js?v=3"></script>
 
 ## How it works
 
@@ -20,6 +20,6 @@ Unlike the standard [Toolkit Matcher](/tools/toolkit-matcher/) which uses keywor
 
 **Step 3.** You get 3–5 personalised recommendations with specific explanations of how each model applies to your situation.
 
-All processing happens via the Anthropic API. Your situation description is sent to Claude for analysis but is not stored.
+Your description is sent securely to Claude through ThinkingKit's own server, used only to make the suggestions, and not stored. If the AI service is ever busy or unavailable, the advisor switches to an instant word-based match so you always get a result.
 
 **Prefer a non-AI approach?** Use the [standard Toolkit Matcher](/tools/toolkit-matcher/) which works entirely client-side with no external calls.

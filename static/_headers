@@ -10,13 +10,13 @@
 /*.html
   Cache-Control: public, max-age=3600, must-revalidate
 
-# CSS — cache aggressively (we can bust with query strings)
+# CSS — fingerprinted by Hugo, safe to cache forever
 /css/*
   Cache-Control: public, max-age=31536000, immutable
 
-# JS — cache aggressively
+# JS — cache for a day (file names are not fingerprinted; pages add ?v= to bust)
 /js/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400
 
 # Fonts served from Google — no headers needed
 
@@ -31,3 +31,7 @@
 # Images — cache aggressively
 /images/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Share images — cache for a week
+/og/*
+  Cache-Control: public, max-age=604800
