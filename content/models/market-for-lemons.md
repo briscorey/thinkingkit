@@ -37,6 +37,10 @@ eBay's reputation system — buyer and seller reviews, star ratings, and feedbac
 
 Look for lemon markets whenever quality is hard for buyers to verify. Ask: "What mechanisms exist to signal quality? Are they working, or is the market degrading because good sellers can't distinguish themselves from bad ones?"
 
+## Common mistakes
+
+The most common mistake is assuming that a low price is simply a good deal. In a market with hidden quality, it may be a signal of poor quality. The second mistake, for sellers of good products, is failing to prove quality: warranties, reviews, inspections and brand reputation exist to close the information gap. The third is thinking the problem is only about cars. It appears in hiring, insurance, freelancing and anywhere quality is hard to check before buying.
+
 ## Try it now
 
 Think of a market you participate in — as buyer or seller. Can quality be verified before purchase? If not, what reputation, warranty, or certification mechanisms exist? Are they sufficient?

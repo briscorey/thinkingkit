@@ -36,6 +36,10 @@ The recession was a temporary input. The behavioural changes it created were per
 
 Apply hysteresis thinking when assessing whether damage is truly reversible. Ask: "Even if I fix the cause, will the system return to its previous state, or has the change become permanent?"
 
+## Common mistakes
+
+The most common mistake is assuming that removing the cause will reverse the damage. A lost customer, a broken trust or an eroded skill may not come back when conditions improve. The second mistake is underestimating the cost of the journey back, which is often much longer than the journey in. The practical lesson is prevention: protect the things that are slow to rebuild, and act early, before a system crosses into a new state.
+
 ## Try it now
 
 Think of a setback in your career, relationships, or health. Has the system fully recovered since the cause was addressed, or are there lasting effects? If lasting, that's hysteresis — and the appropriate response is adaptation rather than restoration.

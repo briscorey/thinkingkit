@@ -23,6 +23,19 @@ Via Negativa improves by removing what's harmful. Minimum Effective Dose finds t
 
 Use Via Negativa when you want to improve something that's underperforming — remove what's dragging it down. Use MED when you want to achieve a result efficiently — find the minimum input needed.
 
+## Side by side
+
+| | Via Negativa | Minimum Effective Dose |
+|---|---|---|
+| **Core question** | What should I remove? | What is the least I can add to get the result? |
+| **Direction** | Subtraction | Careful, minimal addition |
+| **Best for** | Removing harms and clutter | Training, medicine, effort and resources |
+| **Watch out for** | Removing things you don't understand | Underdoing it and getting no effect |
+
+## One situation, two lenses
+
+Someone wants to sleep better. **Via negativa** starts by removing harms: late caffeine, screens in bed, irregular bedtimes. **Minimum effective dose** applies to anything they add: a ten-minute wind-down routine may be enough, so there is no need for an elaborate one. Subtract first, then add only as much as you need.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both.

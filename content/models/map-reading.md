@@ -40,6 +40,10 @@ Microsoft's subsequent transformation — from stagnant also-ran to the world's 
 
 Apply room-reading before any intervention in a social or organisational system. Ask: "Do I understand the actual dynamics here — incentives, relationships, power structures, unwritten rules — well enough to predict how my intervention will be received?"
 
+## Common mistakes
+
+The most common mistake is preparing the content and ignoring the room: the best argument can fail if the timing, the audience or the politics are wrong. The second mistake is reading the room once and never again; moods shift during a meeting, so keep watching. The third is confusing reading the room with telling people what they want to hear. The point is to deliver your message in a way it can land, not to drop the message.
+
 ## Try it now
 
 Think of a situation where you want to make a change. Before acting, map the stakeholders, their incentives, and the likely second-order effects of your action. Does the map suggest your planned approach will work, or does it reveal dynamics you haven't accounted for?

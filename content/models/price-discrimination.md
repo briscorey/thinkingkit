@@ -35,6 +35,10 @@ U.S. law prevents Medicare from negotiating drug prices and restricts importatio
 
 Apply price discrimination awareness whenever the same product costs different amounts in different contexts. Ask: "Am I paying more because the product costs more to deliver to me, or because the seller knows I'll pay more?"
 
+## Common mistakes
+
+The most common mistake is pricing in a way customers see as unfair. People accept student discounts but often react badly to personalised prices that feel hidden. The second mistake is failing to stop customers moving between groups, such as full-price buyers using a discount meant for others. The third is focusing only on revenue; transparent and sensible pricing tiers also help customers choose, which builds trust.
+
 ## Try it now
 
 Check the price of a product you use regularly across different purchasing channels (student vs regular, annual vs monthly, US vs international). How much of the price difference reflects cost differences, and how much is pure segmentation?

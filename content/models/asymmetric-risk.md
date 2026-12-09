@@ -31,6 +31,10 @@ When the crisis hit, the asymmetric payoff was extraordinary. The key wasn't pre
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is underestimating the downside. A bet that 'can only lose a little' sometimes hides a large, rare loss, so check the worst case honestly. The second mistake is taking many asymmetric bets that are all linked to the same risk, so they fail together. The third is giving up too early: asymmetric payoffs usually require many attempts and patience, because most individual bets are expected to fail.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

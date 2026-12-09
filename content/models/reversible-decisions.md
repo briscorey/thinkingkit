@@ -37,6 +37,10 @@ This approach lets Amazon make decisions in hours that competitors deliberate fo
 
 Before every decision, ask: "If this turns out wrong, how hard is it to reverse?" For easily reversible decisions, decide fast and iterate. For irreversible decisions, slow down and get it right.
 
+## Common mistakes
+
+The most common mistake is treating a reversible decision as if it were permanent, which leads to endless debate. The second mistake is the opposite: rushing an irreversible decision because the team is used to moving fast. The third is 'committing' in name only. Disagree and commit means genuinely supporting the decision once it is made, while being clear about what result would make you revisit it.
+
 ## Try it now
 
 Look at your current decision queue. Label each as Type 1 or Type 2. How many Type 2 decisions are you treating as Type 1? Make those right now.

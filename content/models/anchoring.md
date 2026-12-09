@@ -31,6 +31,10 @@ The $999 figure was the anchor. By the time Jobs revealed the real price, $499 f
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is believing you are immune because you know about anchoring. Awareness helps only a little; the first number still pulls on you. The second mistake is letting the other side set the anchor in a negotiation. If you have done your research, it often pays to name a well-reasoned first number yourself. Finally, people anchor on irrelevant numbers too, such as last year's budget or a list price, so ask where any starting figure came from before you adjust from it.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

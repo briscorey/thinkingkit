@@ -34,6 +34,10 @@ The labels create the comparison frame. Without labels, the wines are experience
 
 Apply distinction bias awareness when making purchases or evaluations based on side-by-side comparison. Ask: "Would I notice this difference in actual daily use, or only when comparing them side by side?"
 
+## Common mistakes
+
+The most common mistake is paying extra for differences you will never notice once the product is in use. Ask whether you would spot the difference if you had only one option in front of you. The second mistake is letting specification sheets decide for you; numbers make tiny differences look important. The third is overlooking differences that do matter in use, like comfort or reliability, because they are harder to compare side by side.
+
 ## Try it now
 
 Think of your last significant purchase where you compared options closely. Has the difference you paid extra for actually mattered in daily use? Would you notice it if you hadn't seen the comparison?

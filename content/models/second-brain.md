@@ -37,6 +37,10 @@ Bush described almost exactly what modern note-taking tools (Notion, Obsidian, R
 
 Build a second brain whenever you're overwhelmed by information, repeatedly re-researching things you've already learned, or struggling to connect ideas across domains. The system works best when you're consistently capturing, not just when you remember to.
 
+## Common mistakes
+
+The most common mistake is collecting endlessly and never using what you save. A second brain is only valuable if notes turn into decisions, projects or writing. The second mistake is spending more time perfecting the system than thinking. The third is saving everything. Keep only what resonates or is likely to be useful, and summarise it in your own words so you can understand it quickly later.
+
 ## Try it now
 
 What's one idea, insight, or piece of information you learned this week that you'll probably forget? Write it down in a system you'll actually check. That's the first entry in your second brain.

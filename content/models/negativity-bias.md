@@ -35,6 +35,10 @@ Amazon discovered this dynamic early and designed their review system accordingl
 
 Apply negativity bias awareness when you notice bad news or criticism affecting you disproportionately. Ask: "Am I giving this negative information more weight than its actual significance warrants?"
 
+## Common mistakes
+
+The most common mistake is letting one piece of criticism outweigh many pieces of praise. Count the feedback rather than relying on how it felt. The second mistake is assuming the news, or your own memory, gives a balanced picture; negative events get more attention. The third is overcorrecting into forced positivity. Bad news often contains genuinely important information, so the goal is balance, not ignoring problems.
+
 ## Try it now
 
 Think about feedback you've received recently — both positive and negative. Which do you remember more vividly? Which influenced your behaviour more? The ratio of impact probably doesn't match the ratio of feedback.

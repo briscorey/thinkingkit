@@ -31,6 +31,10 @@ Netflix started at the bottom of the streaming hill and climbed it while Blockbu
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is refusing to accept any temporary drop in performance, which keeps you stuck on a small hill. The second mistake is the opposite: making big disruptive changes with no evidence that a higher peak exists. The third is mistaking hard work for progress. Optimising further on a local peak can make you better at the wrong thing, so step back and ask whether a different approach could do far better.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

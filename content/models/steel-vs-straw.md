@@ -38,6 +38,10 @@ Dennett's rules force steelmanning before criticism. Philosophers who adopted th
 
 Apply steelmanning in any disagreement that matters. Before criticising, ask: "Have I represented their position so well that they would agree with my summary?"
 
+## Common mistakes
+
+The most common mistake is believing your summary of an opposing view is fair without checking. Ask the other person whether your version captures their argument. The second mistake is steelmanning in name only, presenting the strong version briefly before quickly returning to a weak one. The third is thinking a steelman means agreeing. You can build the strongest version of a view and still disagree with it, and your disagreement will be more credible.
+
 ## Try it now
 
 Think of someone whose position you disagree with. Write the strongest possible version of their argument — the version they would be proud of. Then try to defeat that version. If you can, your disagreement is genuine. If you can't, you might be wrong.

@@ -38,6 +38,10 @@ The result: Singapore consistently ranks among the top nations for government ef
 
 Apply accountability thinking when designing incentive structures. Ask: "Does the decision-maker bear meaningful consequences for bad outcomes?" If not, expect decisions optimised for the decision-maker's convenience rather than the organisation's success.
 
+## Common mistakes
+
+The most common mistake is assuming people without consequences will behave as carefully as those who face them. The second mistake is designing accountability that only punishes failure; that can make people avoid sensible risks altogether. The third is attaching consequences to the wrong thing, such as a short-term number instead of the long-term outcome. Good accountability links the decision-maker to the real results of the decision.
+
 ## Try it now
 
 Think of a decision-maker in your organisation whose choices significantly affect others. What happens to them personally when those decisions go wrong? If the answer is "nothing," how could accountability be introduced?

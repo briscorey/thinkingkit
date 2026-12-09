@@ -38,6 +38,10 @@ Apple launched the iPhone from the bottom of a completely different hill — the
 
 Apply fitness landscape thinking when you feel stuck optimising within a diminishing paradigm. Ask: "Am I climbing a local peak? Is there a higher peak that requires crossing a valley to reach?"
 
+## Common mistakes
+
+The most common mistake is assuming the hill you are on is the highest one simply because every small step makes things worse. The second mistake is jumping to a completely new position without any evidence that it is higher; exploration needs small, cheap experiments. The third is forgetting that the landscape itself changes as markets, technology and competitors move, so yesterday's peak may become today's valley.
+
 ## Try it now
 
 Map your current strategy as a point on a landscape. Are you still climbing (improvements are producing results) or at a peak (improvements are producing diminishing returns)? If at a peak, what might the global optimum look like?

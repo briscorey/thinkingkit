@@ -31,6 +31,10 @@ When asked who didn't survive the camp, Stockdale answered: "The optimists. They
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is treating the model as permission to stop caring about things outside your control. You can still care about them; you just shouldn't spend all your energy worrying. The second mistake is drawing the circle too small. Many things that feel out of your control, such as a colleague's behaviour, are actually within your circle of influence through conversation and example. The third is confusing control with outcome: you control the effort, not the result.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

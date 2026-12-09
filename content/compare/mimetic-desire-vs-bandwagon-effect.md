@@ -23,6 +23,19 @@ Mimetic Desire (Girard) says we borrow our desires from models we admire or comp
 
 Use Mimetic Desire awareness for personal decisions — am I wanting this because of who I'm imitating? Use Bandwagon awareness for collective phenomena — am I joining because everyone else is?
 
+## Side by side
+
+| | Mimetic Desire | Bandwagon Effect |
+|---|---|---|
+| **Core idea** | We want what specific others want | We do what many others are doing |
+| **Source** | Individual models we admire or envy | The crowd |
+| **Tends to create** | Rivalry and competition | Trends, fads and herding |
+| **Question to ask** | Who taught me to want this? | Would I choose this if nobody else did? |
+
+## One situation, two lenses
+
+A student suddenly wants a particular brand of trainers. If it's because a friend they admire bought them, that's **mimetic desire**: they are borrowing a specific person's want, and may feel a quiet rivalry with them. If it's because 'everyone at school has them', that's the **bandwagon effect**. The fix is the same question: would I still want this if nobody else did?
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both.

@@ -35,6 +35,10 @@ The scientifically literate weren't more objective — they were better at const
 
 Apply identity-protective cognition awareness whenever you find yourself evaluating evidence on a topic where your group has a strong position. Ask: "Am I evaluating this evidence on its merits, or through the lens of my group identity?"
 
+## Common mistakes
+
+The most common mistake is thinking this only affects other people, especially the 'other side'. Everyone weighs evidence through their own group identity. The second mistake is attacking someone's identity when you want them to change their mind; that usually makes them defend their position harder. It works better to frame evidence in a way that fits their values. The third is mistaking strong feelings about a group for strong evidence about a fact.
+
 ## Try it now
 
 Pick a topic where your social group has a strong consensus view. Now find the strongest evidence against that view. Notice your emotional response. Is the evidence genuinely weak, or does it just feel threatening?

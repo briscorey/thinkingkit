@@ -23,6 +23,19 @@ Expected Value gives you the average outcome across many parallel attempts. Ergo
 
 Use Expected Value for decisions you'll make many times where no single outcome can eliminate you. Use Ergodicity awareness for one-shot or sequential decisions where a bad outcome could knock you out of the game permanently.
 
+## Side by side
+
+| | Ergodicity | Expected Value |
+|---|---|---|
+| **Core question** | What happens to one person repeating this over time? | What is the average outcome across all possibilities? |
+| **Strength** | Spots the danger of ruin | Fast, clear comparison of options |
+| **Fails when** | Rarely; it is a check on EV | A single bad outcome ends the game |
+| **Rule of thumb** | Avoid anything with a chance of ruin | Use when you can repeat and survive many times |
+
+## One situation, two lenses
+
+A game offers +50% on your money for heads and −40% for tails. The **expected value** per round is positive (+5%), so it looks attractive. But for one person playing again and again, the typical result shrinks, because a win followed by a loss leaves you with 90% of what you had. **Ergodicity** explains why: the group average and the individual's experience over time are not the same.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both.

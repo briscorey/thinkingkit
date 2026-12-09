@@ -31,6 +31,10 @@ Both narratives were constructed after the fact. Before the collapse, the data w
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is believing the most satisfying story rather than the best-supported one. A good story often has fewer causes and more certainty than reality. The second mistake is reading success stories as recipes, when luck and timing played a large part. The third is building a story first and then searching for evidence to fit it. Try writing down two or three alternative explanations before deciding which one the evidence actually supports.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

@@ -27,6 +27,19 @@ Use the Eisenhower Matrix at the start of each week to sort your tasks and prote
 
 Eisenhower himself used ruthless prioritisation to plan D-Day, focusing only on decisions that required his personal judgment. Netflix understood Opportunity Cost better than Blockbuster — recognising that customers were giving up time, convenience, and anxiety to the late-fee model.
 
+## Side by side
+
+| | Eisenhower Matrix | Opportunity Cost |
+|---|---|---|
+| **Core question** | Is this urgent, important, both or neither? | What am I giving up by doing this? |
+| **Output** | A sorted to-do list in four quadrants | A comparison with the next best alternative |
+| **Best for** | Daily and weekly prioritising | Any choice about time, money or attention |
+| **Watch out for** | Labelling everything 'important' | Forgetting that doing nothing also has a cost |
+
+## One situation, two lenses
+
+A teacher has a free period. The **Eisenhower matrix** sorts the options: marking due tomorrow is urgent and important; planning next term's unit is important but not urgent; replying to a non-urgent email is neither. **Opportunity cost** then sharpens the choice: an hour on emails is an hour not spent on the unit that would save ten hours later.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Eisenhower Matrix and Opportunity Cost often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

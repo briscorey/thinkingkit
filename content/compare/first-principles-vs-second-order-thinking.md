@@ -27,6 +27,19 @@ Use First Principles when you suspect the conventional approach is fundamentally
 
 Elon Musk used First Principles to rethink rocket costs from raw materials up. Howard Marks uses Second-Order Thinking to find investments that the market has mispriced by thinking one step further than the consensus.
 
+## Side by side
+
+| | First Principles Thinking | Second-Order Thinking |
+|---|---|---|
+| **Direction** | Down to the basics | Forward into consequences |
+| **Core question** | What do we know is fundamentally true? | And then what? |
+| **Best for** | Designing a new solution | Testing a solution before you commit |
+| **Watch out for** | Rebuilding things that already work | Endless what-ifs with no decision |
+
+## One situation, two lenses
+
+A city wants to reduce traffic. **First principles** breaks the problem down: people need to get from A to B quickly, safely and cheaply. That opens options beyond new roads, such as buses, cycle lanes and remote work. **Second-order thinking** then tests each idea: a new road may attract more cars and fill up again within a few years. Build with first principles; check with second-order thinking.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. First Principles Thinking and Second-Order Thinking often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

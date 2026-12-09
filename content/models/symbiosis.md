@@ -38,6 +38,10 @@ By 2024, the App Store ecosystem had generated over $1 trillion for developers. 
 
 Apply symbiosis thinking when evaluating partnerships. Ask: "Does each party genuinely gain more from the partnership than they could independently? Is the value creation mutual, or is one party extracting value at the other's expense?"
 
+## Common mistakes
+
+The most common mistake is assuming a partnership is mutually beneficial without checking that both sides are actually gaining. Some relationships drift into one side benefiting at the other's expense. The second mistake is letting a partner become a single point of failure, so that if they leave, you cannot function. The third is underinvesting in the relationship. Lasting partnerships need regular attention, clear expectations and fair sharing of value.
+
 ## Try it now
 
 Map your most important professional relationships. Which are truly symbiotic (both sides stronger together) versus parasitic (one side gaining at the other's expense)? How could you strengthen the symbiotic ones?

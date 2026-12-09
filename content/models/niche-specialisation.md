@@ -37,6 +37,10 @@ Federer went on to win 20 Grand Slam titles and is widely considered the most co
 
 Ask: "Is my environment stable and well-defined (specialise early) or volatile and ambiguous (stay broad longer)?" Most career environments are far more volatile than people assume, which argues for broader skill development than conventional wisdom suggests.
 
+## Common mistakes
+
+The most common mistake is specialising deeply in an area that is changing fast, leaving no way to adapt. The second mistake is staying a generalist so long that you never become excellent at anything valuable. The third is seeing it as a single permanent choice. Many people build a 'T-shaped' profile: broad general knowledge plus one or two deep specialisms, reviewed as the environment changes.
+
 ## Try it now
 
 Map your current skills. Are you a deep specialist or a broad generalist? Given the volatility of your environment, is that the right balance? What adjacent skills might you develop to add resilience?

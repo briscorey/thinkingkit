@@ -36,6 +36,10 @@ When told about the anchoring effect, agents denied being influenced. They belie
 
 Apply anchoring awareness in any estimation or negotiation. Ask: "What was the first number I encountered? Is my estimate drifting toward that number?" In negotiations, recognise that making the first offer sets the anchor.
 
+## Common mistakes
+
+The most common mistake is adjusting from a bad starting point at all. If the anchor is arbitrary, throw it away and build an estimate from scratch. The second mistake is stopping too soon: when you adjust, keep going until you feel you have clearly gone too far, then come back. The third is using a single anchor. Generate several independent starting points, such as a base rate, a comparable case and a bottom-up estimate, then compare them.
+
 ## Try it now
 
 Next time you need to estimate something, write down your estimate before looking at anyone else's number. Then compare. If your estimate shifts significantly after seeing theirs, anchoring is at work.

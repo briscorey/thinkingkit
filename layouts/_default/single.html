@@ -6,6 +6,16 @@
   {{ partial "page-hero.html" (dict "page" . "i" $i "glyph" true) }}
   <div class="article-wrap {{ if not (gt (len (findRE "<li" .TableOfContents)) 2) }}article-wrap--single{{ end }}" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
     <div class="prose">
+      {{- if eq .Section "compare" }}
+      {{- $slugs := slice }}{{ range findRE `/models/[a-z0-9-]+/` .RawContent }}{{ $slugs = $slugs | append . }}{{ end }}
+      {{- $slugs = $slugs | uniq }}
+      {{- if ge (len $slugs) 2 }}
+      <div class="vs-duo">
+        {{ with site.GetPage (strings.TrimSuffix "/" (index $slugs 0)) }}{{ partial "model-card.html" . }}{{ end }}
+        <span class="vs-duo-badge">vs</span>
+        {{ with site.GetPage (strings.TrimSuffix "/" (index $slugs 1)) }}{{ partial "model-card.html" . }}{{ end }}
+      </div>
+      {{- end }}{{ end }}
       {{ .Content }}
     </div>
     {{ if gt (len (findRE "<li" .TableOfContents)) 2 }}<aside class="toc" aria-label="On this page"><span class="label">On this page</span>{{ .TableOfContents }}</aside>{{ end }}

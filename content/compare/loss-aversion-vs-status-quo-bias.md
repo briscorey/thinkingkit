@@ -27,6 +27,19 @@ Use Loss Aversion awareness when evaluating any change — ask whether the poten
 
 Kodak's executives exhibited both: Loss Aversion made the potential loss of the film business feel more threatening than the potential gain of leading digital photography. Status Quo Bias meant they defaulted to protecting the existing business rather than actively choosing between the two paths.
 
+## Side by side
+
+| | Loss Aversion | Status Quo Bias |
+|---|---|---|
+| **Core idea** | Losses hurt more than equal gains please | We prefer things to stay as they are |
+| **Shows up as** | Refusing fair bets, holding losing investments | Sticking with defaults and old habits |
+| **Link** | One of the reasons status quo bias exists | Partly driven by loss aversion |
+| **Fix** | Reframe in terms of total outcomes | Ask: would I choose this today if starting fresh? |
+
+## One situation, two lenses
+
+A family keeps an expensive phone plan they rarely use. **Status quo bias** keeps them on it because switching takes effort and the current plan is familiar. **Loss aversion** adds weight: the features they might lose feel bigger than the money they would save. Asking 'If we were choosing a plan today, would we pick this one?' cuts through both.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Loss Aversion and Status Quo Bias often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

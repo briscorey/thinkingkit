@@ -31,6 +31,10 @@ The lesson isn't about investing — it's about any domain where gains compound.
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is giving up during the early, flat part of the curve, when the results seem too small to matter. The second mistake is interrupting the process: withdrawing savings, skipping practice or resetting a habit restarts the slow phase. The third is forgetting that compounding works against you too, through debt, bad habits and small recurring costs. Finally, check the rate: small differences in the rate of growth make huge differences over long periods.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

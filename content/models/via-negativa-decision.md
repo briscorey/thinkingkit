@@ -37,6 +37,10 @@ The constrained menu allows In-N-Out to maintain exceptional quality on every it
 
 Before adding anything new to your life, work, or systems, ask the Via Negativa question first: "What could I remove that would improve things more than anything I could add?"
 
+## Common mistakes
+
+The most common mistake is removing things without first understanding what they do, which turns subtraction into damage. The second mistake is only removing small, easy things while the big drains remain. Ask what single removal would make the biggest difference. The third is treating removal as a one-off. Commitments, tools and habits creep back over time, so make subtraction a regular review.
+
 ## Try it now
 
 List three things you could remove from your work this week — a meeting, a report, a process step, a tool. Would the output suffer? If not, remove them. The freed capacity is your improvement.

@@ -31,6 +31,10 @@ The finding has been replicated hundreds of times across domains. Whether presen
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is reacting to the first frame you hear. Before deciding, restate the information in the opposite frame, so '90% survive' also becomes '10% die', and check whether your choice changes. The second mistake is using framing to manipulate rather than to clarify; people notice, and trust suffers. The third is thinking numbers are frame-free. Percentages, absolute numbers and 'one in X' all feel different, so present more than one.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

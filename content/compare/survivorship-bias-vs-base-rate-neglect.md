@@ -23,6 +23,19 @@ Survivorship Bias means you're only seeing the winners and missing the losers. B
 
 Use Survivorship Bias awareness when learning from success stories — ask 'who tried the same thing and failed?' Use Base Rate awareness before making predictions — ask 'how common is this outcome in general?'
 
+## Side by side
+
+| | Survivorship Bias | Base Rate Neglect |
+|---|---|---|
+| **What goes wrong** | We only see the winners | We ignore how common an outcome is overall |
+| **Missing data** | The failures that disappeared | The general statistics |
+| **Classic example** | Studying only successful start-ups | Thinking 'this start-up will surely succeed' |
+| **Fix** | Look for the graveyard | Start from the overall success rate |
+
+## One situation, two lenses
+
+Someone reads three biographies of college dropouts who became billionaires and decides dropping out is a good path. **Survivorship bias** explains the sample: the many dropouts who didn't succeed don't get biographies. **Base rate neglect** explains the judgement: they ignored how rarely dropping out leads to great wealth. Together, they turn a few striking stories into a bad plan.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both.

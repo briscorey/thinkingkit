@@ -27,6 +27,19 @@ Use Feedback Loops to understand why a system is behaving the way it does — lo
 
 The Three Mile Island disaster resulted from a feedback loop failure — faulty instruments turned a negative feedback loop into a positive one. Rent control policies illustrate Second-Order Thinking — the first-order effect (lower rents) leads to second-order effects (reduced housing supply) that worsen the original problem.
 
+## Side by side
+
+| | Feedback Loops | Second-Order Thinking |
+|---|---|---|
+| **Core question** | How do outputs feed back into the system? | And then what happens? |
+| **Picture** | A circle of cause and effect | A chain of consequences |
+| **Best for** | Understanding ongoing systems | Thinking through one decision's ripple effects |
+| **Watch out for** | Missing delays in the loop | Stopping at the first consequence |
+
+## One situation, two lenses
+
+A school introduces homework detentions. **Second-order thinking** asks what follows: students rush homework to avoid detention, and quality drops. **Feedback loops** look at the cycle: lower quality leads to more teacher time chasing it, which leaves less time for feedback, which lowers quality further. One traces the chain; the other spots the loop that keeps it going.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Feedback Loops and Second-Order Thinking often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

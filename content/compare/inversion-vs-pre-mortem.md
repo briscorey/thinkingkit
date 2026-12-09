@@ -27,6 +27,19 @@ Use Inversion early in the thinking process to reframe a hard forward question i
 
 Charlie Munger uses Inversion as a daily thinking habit across all decisions. Gary Klein developed the Pre-Mortem as a team exercise specifically for project planning, giving team members permission to voice concerns that groupthink would normally suppress.
 
+## Side by side
+
+| | Inversion | Pre-Mortem |
+|---|---|---|
+| **Core question** | What would guarantee failure? | It has failed; what went wrong? |
+| **When** | Early, to reframe any goal | Later, once a concrete plan exists |
+| **Who** | Anyone, alone or in a group | Usually a team |
+| **Output** | A list of things to avoid | A ranked list of plan risks to fix |
+
+## One situation, two lenses
+
+Planning a school trip, start with **inversion**: what would guarantee a terrible trip? No permission slips, no wet-weather plan, an unrealistic timetable. Avoid those as you plan. Once the plan is written, run a **pre-mortem** with the staff: 'It's the day after the trip and it went badly. Why?' Someone may mention the coach company's poor record, which you can still fix.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Inversion and Pre-Mortem often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

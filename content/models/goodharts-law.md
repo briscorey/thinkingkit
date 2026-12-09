@@ -31,6 +31,10 @@ Every modern organisation faces the same dynamic. Schools measured by test score
 
 Apply this model whenever you notice its pattern appearing in your decision-making, your team's behaviour, or the systems around you. It is especially valuable in high-stakes situations where the cost of this error is significant.
 
+## Common mistakes
+
+The most common mistake is relying on a single number. Use a small set of measures that are hard to game all at once. The second mistake is forgetting the purpose behind the metric; review regularly whether hitting the target is still producing the result you wanted. The third is blaming people for gaming a badly designed target. If a metric can be met without the real goal being met, the design is the problem.
+
 ## Try it now
 
 Think of a recent decision or situation where this model might have been relevant. How would your approach have changed if you had explicitly considered it?

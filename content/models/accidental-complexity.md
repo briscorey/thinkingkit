@@ -37,6 +37,10 @@ The essential complexity of taxation is modest: determine income, apply a rate. 
 
 Apply this distinction whenever a system feels harder than it should be. Ask: "Is this difficulty coming from the problem itself, or from how we've chosen to solve it?"
 
+## Common mistakes
+
+The most common mistake is attacking essential complexity as if it were accidental, simplifying away something the problem genuinely needs, such as a legal rule or an edge case real users hit. The second mistake is the opposite: accepting accidental complexity as 'just how it is' because it has been there a long time. The third is adding a new tool or layer to hide complexity. That often just moves it somewhere harder to see.
+
 ## Try it now
 
 Pick a process in your work that feels unnecessarily complicated. Separate the essential complexity (what's genuinely hard about the underlying problem) from the accidental complexity (what's hard because of the tools, processes, or structures you've built around it). Could you solve the essential problem with a simpler approach?

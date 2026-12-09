@@ -36,6 +36,10 @@ Millions of amateur players saw Moneymaker's outcome and concluded that his aggr
 
 Apply process-outcome thinking after every important decision. Ask: "Given what I knew at the time, was the reasoning sound?" Judge past decisions by the quality of the thinking, not the quality of the luck.
 
+## Common mistakes
+
+The most common mistake is judging a decision entirely by how it turned out. A good outcome can hide a reckless decision, and a bad outcome can follow a sensible one. The second mistake is not recording your reasoning at the time, which makes honest review impossible later. The third is using 'it was bad luck' as a permanent excuse. Over many decisions, a good process should produce better results on average.
+
 ## Try it now
 
 Think of a recent decision that produced a bad outcome. Was the process actually bad, or was the outcome unlucky? If you'd make the same decision again with the same information, the process was good — the outcome was just noise.

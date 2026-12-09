@@ -27,6 +27,19 @@ Use the Pareto Principle to identify which 20% of your efforts produce 80% of yo
 
 Vilfredo Pareto discovered that 20% of pea pods produced 80% of his peas. Eli Goldratt discovered that one slow machine (the NCX-10) was constraining an entire factory's output. Both insights led to the same action: concentrate effort on the vital few, not the trivial many.
 
+## Side by side
+
+| | Pareto Principle | Bottleneck / Theory of Constraints |
+|---|---|---|
+| **Core question** | Which few causes produce most results? | Which single step limits the whole system? |
+| **Applies to** | Customers, tasks, problems, causes | Processes and flows |
+| **Action** | Focus on the vital few | Fix the constraint first, ignore the rest for now |
+| **Watch out for** | Treating 80/20 as an exact law | Missing that the bottleneck moves once fixed |
+
+## One situation, two lenses
+
+A café wants to serve more customers. **Pareto** shows that 20% of menu items make about 80% of sales, so simplify around them. **Bottleneck** thinking shows that one coffee machine limits how fast orders go out, so adding staff at the till won't help. Use Pareto to choose where to focus, and the bottleneck to see what is actually holding the flow back.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Pareto Principle and Bottleneck / Theory of Constraints often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

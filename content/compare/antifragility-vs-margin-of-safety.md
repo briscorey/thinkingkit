@@ -27,6 +27,19 @@ Use Margin of Safety for situations where your goal is survival and stability. U
 
 Benjamin Graham's value investing approach uses Margin of Safety — buy stocks below their intrinsic value so you have a buffer against being wrong. Nassim Taleb's barbell strategy uses Antifragility — combine ultra-safe assets with small speculative bets that pay off enormously in crises.
 
+## Side by side
+
+| | Antifragility | Margin of Safety |
+|---|---|---|
+| **Core question** | How can shocks make me stronger? | How much buffer do I need to survive shocks? |
+| **Goal** | Gain from disorder | Avoid being broken by disorder |
+| **Typical move** | Small, frequent stressors and experiments | Extra savings, spare capacity, conservative estimates |
+| **Watch out for** | Mistaking reckless risk for antifragility | Making the buffer so large it wastes resources |
+
+## One situation, two lenses
+
+A small bakery faces an uncertain year. **Margin of safety** says: keep three months of costs in the bank and order a little more flour than you expect to need. **Antifragility** adds: run cheap weekly experiments with new products, so that when customer tastes shift, the shop learns and grows instead of just surviving. The buffer keeps it alive; the experiments make it better.
+
 ## They work together
 
 These models aren't competitors — they're complements. The best thinkers use both, selecting the right tool for the right situation. Antifragility and Margin of Safety often appear together in [Model Chains](/learn/model-chains/), where the output of one feeds into the other.

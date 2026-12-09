@@ -36,6 +36,10 @@ The content was consistent. The audience design was masterful. Each audience rec
 
 Apply audience design before any communication that matters. Ask: "Who is receiving this? What do they already know? What do they care about? What do I want them to do after receiving this?"
 
+## Common mistakes
+
+The most common mistake is designing for an imaginary 'average' listener who doesn't exist. Picture one real person in the audience instead. The second mistake is dumbing things down when you should be clearing them up: simple words are good, but leaving out the key idea is not. The third is forgetting that the same audience changes with context. A tired board at 5pm needs a different version from the same board at 9am.
+
 ## Try it now
 
 Take a message you need to send. Before writing it, write three bullet points about your audience: what they know, what they care about, and what action you want them to take. Now draft the message. Does it address all three?

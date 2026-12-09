@@ -34,6 +34,10 @@ During the 1940 Blitz, Londoners noticed that some neighbourhoods were bombed re
 
 Apply clustering illusion awareness whenever you notice a "pattern" in data. Ask: "Could this pattern arise by chance? How does this compare to what random data would look like?"
 
+## Common mistakes
+
+The most common mistake is acting on a streak before checking whether chance alone could explain it. With enough data, random clusters are guaranteed to appear. The second mistake is searching through lots of data until something looks unusual, then treating that one cluster as meaningful. The third is ignoring how small the sample is. Five wins in a row means much less than it feels like, so wait for more data or test the pattern on fresh data.
+
 ## Try it now
 
 Flip a coin 20 times and write down the sequence. You'll almost certainly see "streaks" of 3-4 in a row. Are they meaningful? No — they're what randomness looks like in small samples.
