@@ -1,0 +1,19 @@
+{{- /* Colourful page header. Context: dict "page" . "i" slot "glyph" bool */ -}}
+{{- $p := .page -}}
+{{- $c := index site.Data.tk.palette .i -}}
+<header class="page-hero" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+  <div class="page-hero-dots"></div>
+  <div class="page-hero-inner">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        {{- if and (not $p.IsSection) (ne $p.Kind "home") (ne $p.Section "") }}{{ with $p.Parent }}{{ if not .IsHome }}<span>/</span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}
+      </nav>
+      {{ with $p.Params.question_hook }}<p class="question-hook">“{{ . }}”</p>{{ end }}
+      <h1>{{ $p.Title }}</h1>
+      {{ with ($p.Params.one_liner | default $p.Params.description) }}<p class="one-liner">{{ . }}</p>{{ end }}
+      {{ with .meta }}<div class="model-meta">{{ . }}</div>{{ end }}
+    </div>
+    {{ if .glyph }}<div class="hero-glyph">{{ partial "glyph.html" (dict "seed" $p.Title "i" (mod (add .i 5) 10)) }}</div>{{ end }}
+  </div>
+</header>

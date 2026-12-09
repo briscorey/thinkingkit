@@ -1,0 +1,62 @@
+# ThinkingKit colour system.
+# Every discipline and use case points at one palette slot (0-9),
+# so a model's colour comes from its first discipline everywhere on the site.
+palette:
+  - { name: coral,  hex: "#FF5A3C", soft: "#FFE3DC" }
+  - { name: pink,   hex: "#FF4FA0", soft: "#FFE0EF" }
+  - { name: violet, hex: "#7B5CFF", soft: "#E9E3FF" }
+  - { name: blue,   hex: "#2F7BFF", soft: "#DDE9FF" }
+  - { name: cyan,   hex: "#00B4D8", soft: "#D6F5FB" }
+  - { name: teal,   hex: "#10B59C", soft: "#D3F5EE" }
+  - { name: lime,   hex: "#7CC520", soft: "#E8F6D2" }
+  - { name: yellow, hex: "#FFC21A", soft: "#FFF3CC" }
+  - { name: orange, hex: "#FF8A1F", soft: "#FFE8D2" }
+  - { name: plum,   hex: "#B455E6", soft: "#F3E1FB" }
+
+disciplines:
+  "Psychology": 1
+  "General Thinking": 0
+  "Economics": 5
+  "Systems Thinking": 2
+  "Mathematics": 3
+  "Philosophy": 9
+  "Communication": 4
+  "Biology": 6
+  "Engineering": 8
+  "Physics": 7
+  "Making Decisions": 0
+  "Understanding Systems": 2
+  "Evaluating Arguments": 9
+  "Solving Problems": 8
+  "Managing Risk": 1
+  "Leading Teams": 5
+
+usecases:
+  "Making Decisions": 0
+  "Evaluating Arguments": 9
+  "Understanding Systems": 2
+  "Solving Problems": 8
+  "Managing Risk": 1
+  "Leading Teams": 5
+  "Communication": 4
+  "Innovation": 7
+
+# Same colours keyed by URL slug, for taxonomy pages.
+slugs:
+  psychology: 1
+  general-thinking: 0
+  economics: 5
+  systems-thinking: 2
+  mathematics: 3
+  philosophy: 9
+  communication: 4
+  biology: 6
+  engineering: 8
+  physics: 7
+  making-decisions: 0
+  evaluating-arguments: 9
+  understanding-systems: 2
+  solving-problems: 8
+  managing-risk: 1
+  leading-teams: 5
+  innovation: 7

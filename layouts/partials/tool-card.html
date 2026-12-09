@@ -1,0 +1,10 @@
+{{- $i := mod (add .Weight 12) 10 -}}
+{{- $c := index site.Data.tk.palette $i -}}
+<a href="{{ .RelPermalink }}" class="tool-card animate-in" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+  <div class="tool-glyph">{{ partial "glyph.html" (dict "seed" (print .Title "tool") "i" $i) }}</div>
+  <div>
+    <h3>{{ .Title }}</h3>
+    <p>{{ .Params.description }}</p>
+    {{ with .Params.time_estimate }}<span class="time">⏱ {{ . }}</span>{{ end }}
+  </div>
+</a>

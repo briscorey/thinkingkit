@@ -1,195 +1,177 @@
 {{ define "main" }}
+{{- $pal := site.Data.tk.palette }}
+{{- $models := where .Site.RegularPages "Section" "models" }}
+{{- $tools := where .Site.RegularPages "Section" "tools" }}
+{{- $foundation := where $models "Params.difficulty" "Foundation" }}
 
-<!-- Hero -->
+<!-- ================= HERO ================= -->
 <section class="hero">
-  <div class="hero-content">
-    <svg class="logo-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-      <line x1="50" y1="20" x2="25" y2="45" stroke="#E8523F" stroke-width="2.5" opacity="0.5"/>
-      <line x1="50" y1="20" x2="75" y2="45" stroke="#E8523F" stroke-width="2.5" opacity="0.5"/>
-      <line x1="25" y1="45" x2="35" y2="80" stroke="#E8523F" stroke-width="2.5" opacity="0.5"/>
-      <line x1="75" y1="45" x2="65" y2="80" stroke="#E8523F" stroke-width="2.5" opacity="0.5"/>
-      <line x1="35" y1="80" x2="65" y2="80" stroke="#E8523F" stroke-width="2.5" opacity="0.5"/>
-      <line x1="25" y1="45" x2="75" y2="45" stroke="#E8523F" stroke-width="1.5" opacity="0.25"/>
-      <circle cx="50" cy="20" r="5" fill="#E8523F"/>
-      <circle cx="25" cy="45" r="5" fill="#E8523F"/>
-      <circle cx="75" cy="45" r="5" fill="#E8523F"/>
-      <circle cx="35" cy="80" r="5" fill="#E8523F"/>
-      <circle cx="65" cy="80" r="5" fill="#E8523F"/>
-    </svg>
-    <h1>Think better.<br>Decide <em>clearly</em>.</h1>
-    <p class="hero-sub">A free, interactive library of mental models, decision frameworks, and thinking tools. Learn the frameworks that the world's best thinkers use — then apply them to your own life.</p>
-    <div class="hero-cta">
-      <a href="/models/" class="btn btn-primary">Explore models</a>
-      <a href="/tools/" class="btn btn-secondary">Try the tools</a>
+  <span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span>
+  <div class="hero-grid">
+    <div>
+      <span class="hero-badge"><b>FREE</b> {{ len $models }} mental models · {{ len $tools }} tools · no sign-up</span>
+      <h1>Think <span class="hl hl--yellow">better.</span><br>Decide <span class="hl hl--pink">clearly.</span></h1>
+      <p class="hero-sub">A bright, interactive library of mental models and decision tools. Learn how great thinkers reason, then try it on your own problems in minutes.</p>
+      <div class="hero-cta">
+        <a href="/models/" class="btn btn-primary">Explore the models
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="/tools/" class="btn btn-secondary">Try a thinking tool</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="A few of the foundation models">
+      {{- range first 9 $foundation }}
+      {{- $i := partial "color-index.html" . }}
+      <a class="tile" href="{{ .RelPermalink }}">{{ partial "glyph.html" (dict "seed" .Title "i" $i) }}<span>{{ .Title }}</span></a>
+      {{- end }}
     </div>
   </div>
 </section>
 
-<!-- What is ThinkingKit -->
+<!-- ================= STATS ================= -->
+<section class="stats" aria-label="ThinkingKit in numbers">
+  <div class="stats-inner">
+    <div class="stat" style="--hue:var(--yellow)"><strong>{{ len $models }}</strong><span>mental models</span></div>
+    <div class="stat" style="--hue:var(--pink)"><strong>{{ len $tools }}</strong><span>interactive tools</span></div>
+    <div class="stat" style="--hue:var(--cyan)"><strong>{{ len (where .Site.RegularPages "Section" "compare") }}</strong><span>head-to-head comparisons</span></div>
+    <div class="stat" style="--hue:var(--lime)"><strong>{{ len .Site.Taxonomies.disciplines }}</strong><span>disciplines</span></div>
+    <div class="stat" style="--hue:var(--coral)"><strong>0</strong><span>paywalls or sign-ups</span></div>
+  </div>
+</section>
+
+<!-- ================= GOALS ================= -->
+<section class="section section--tight">
+  <div class="wrapper">
+    <div class="section-header animate-in">
+      <span class="label" style="--hue:var(--lime)">Start from your problem</span>
+      <h2>What are you trying to do?</h2>
+    </div>
+    <div class="goal-grid">
+      {{- range $slug, $terms := .Site.Taxonomies.usecases }}
+      {{- $i := index site.Data.tk.slugs (urlize $slug) | default 7 }}{{ $c := index $pal $i }}
+      <a class="goal animate-in" href="{{ $terms.Page.RelPermalink }}" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+        <i aria-hidden="true">→</i>
+        <span>{{ $slug | humanize }}<small>{{ len $terms }} models</small></span>
+      </a>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<!-- ================= ESSENTIALS ================= -->
+<section class="section section--cream2">
+  <div class="wrapper">
+    <div class="section-header animate-in">
+      <span class="label" style="--hue:var(--coral)">Start with the essentials</span>
+      <h2>Six models that sharpen <span class="hl hl--cyan">every</span> decision</h2>
+      <p>Master these foundations first. Each one comes with a picture, real examples and a five-minute exercise.</p>
+    </div>
+    <div class="card-grid">
+      {{ range first 6 $models }}{{ partial "model-card.html" . }}{{ end }}
+    </div>
+    <div class="section-foot animate-in">
+      <a href="/models/" class="btn btn-yellow">Browse all {{ len $models }} models →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DISCIPLINES ================= -->
 <section class="section">
   <div class="wrapper">
     <div class="section-header animate-in">
-      <span class="label">The idea</span>
-      <h2>Your mind already has the hardware. This is the software upgrade.</h2>
-      <p>Mental models are thinking tools — repeatable frameworks that help you understand problems, avoid mistakes, and make better decisions. ThinkingKit gives you a library of the most powerful ones, with interactive tools to actually use them.</p>
+      <span class="label" style="--hue:var(--violet)">A latticework of ideas</span>
+      <h2>Borrow the best ideas from every field</h2>
+      <p>Physics, biology, economics, psychology and more. Each colour on ThinkingKit is a discipline, so you can see where an idea comes from at a glance.</p>
     </div>
+    <div class="tile-grid">
+      {{- range .Site.Taxonomies.disciplines.ByCount }}
+      {{- $s := urlize .Name }}
+      {{- $i := index site.Data.tk.slugs $s | default 0 }}{{ $c := index $pal $i }}
+      <a class="topic-tile animate-in" href="{{ .Page.RelPermalink }}" style="--hue:{{ $c.hex }}">
+        <h3>{{ replace (replace .Page.Title " Mental Models" "") " & " " & " }}</h3>
+        <span class="count">{{ .Count }} models</span>
+        {{ partial "glyph.html" (dict "seed" $s "i" (mod (add $i 4) 10)) }}
+      </a>
+      {{- end }}
+    </div>
+  </div>
+</section>
 
-    <div class="feature-grid">
-      <div class="feature-item animate-in">
-        <div class="feature-number">01</div>
-        <h3>Learn the models</h3>
-        <p>Each model explained with visual diagrams, real-world examples, and a clear question hook — not academic jargon.</p>
+<!-- ================= TOOLS ================= -->
+<section class="section section--ink">
+  <div class="wrapper">
+    <div class="section-header animate-in">
+      <span class="label" style="--hue:var(--pink)">Interactive tools</span>
+      <h2>Don't just read about it. <span style="color:var(--yellow)">Do it.</span></h2>
+      <p>Most mental-model sites are encyclopedias. These tools walk you through a real decision, step by step, right in your browser.</p>
+    </div>
+    <div class="tool-grid">
+      {{ range $tools.ByWeight }}{{ partial "tool-card.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section">
+  <div class="wrapper">
+    <div class="section-header animate-in">
+      <span class="label" style="--hue:var(--yellow)">How it works</span>
+      <h2>Learn it. Use it. Keep it.</h2>
+    </div>
+    <div class="steps">
+      <div class="step animate-in" style="--hue:var(--coral);--hue-soft:var(--coral-soft)">
+        <h3>Learn the model</h3>
+        <p>Plain-English explanations with diagrams, real-world examples and the classic mistakes to avoid. No jargon.</p>
       </div>
-      <div class="feature-item animate-in">
-        <div class="feature-number">02</div>
-        <h3>Use the tools</h3>
-        <p>Interactive decision matrices, bias checks, and framework walkthroughs. Don't just read about thinking better — practice it.</p>
+      <div class="step animate-in" style="--hue:var(--cyan);--hue-soft:var(--cyan-soft)">
+        <h3>Use a tool</h3>
+        <p>Run a decision matrix, a pre-mortem or a bias check on something you're actually deciding this week.</p>
       </div>
-      <div class="feature-item animate-in">
-        <div class="feature-number">03</div>
-        <h3>Build your latticework</h3>
-        <p>Track which models you've learned and applied. Over time, build a personal toolkit that compounds your judgment.</p>
+      <div class="step animate-in" style="--hue:var(--lime);--hue-soft:var(--lime-soft)">
+        <h3>Keep a journal</h3>
+        <p>Log which models you used and what happened in the <a href="/tools/thinking-journal/">Thinking Journal</a>. It saves in your browser, with no account.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Featured Models -->
-<section class="section" class="section--alt">
+<!-- ================= MODEL OF THE DAY ================= -->
+<section class="section section--cream2">
   <div class="wrapper">
     <div class="section-header animate-in">
-      <span class="label">Mental models</span>
-      <h2>Start with the essentials</h2>
-      <p>These are the foundational frameworks. Master these first, and every decision gets sharper.</p>
+      <span class="label" style="--hue:var(--pink)">Model of the day</span>
+      <h2>Today's thinking tool</h2>
     </div>
-
-    <div class="card-grid">
-      {{ range first 6 (where .Site.RegularPages "Section" "models") }}
-      <a href="{{ .Permalink }}" class="card animate-in">
-        <div class="card-icon">{{ with .Params.icon }}{{ . }}{{ else }}◆{{ end }}</div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Params.one_liner }}</p>
-        <div class="card-meta">
-          {{ with .Params.difficulty }}<span class="card-tag">{{ . }}</span>{{ end }}
-          {{ with .Params.disciplines }}{{ range first 1 . }}<span class="card-tag card-tag--teal">{{ . }}</span>{{ end }}{{ end }}
+    <div id="motd-set">
+    {{- range $n, $m := first 31 $foundation }}
+      {{- $i := partial "color-index.html" $m }}{{ $c := index $pal $i }}
+      <a href="{{ $m.RelPermalink }}" class="motd animate-in" data-motd="{{ $n }}" {{ if gt $n 0 }}hidden{{ end }} style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }};color:inherit">
+        <div class="motd-art">{{ partial "glyph.html" (dict "seed" $m.Title "i" (mod (add $i 5) 10)) }}</div>
+        <div class="motd-body">
+          {{ with $m.Params.question_hook }}<span class="card-tag">{{ . }}</span>{{ end }}
+          <h3>{{ $m.Title }}</h3>
+          <p>{{ $m.Params.one_liner }}</p>
+          <span class="btn btn-dark">Read today's model →</span>
         </div>
       </a>
-      {{ end }}
-    </div>
-
-    <div class="text-center mt-xl animate-in">
-      <a href="/models/" class="btn btn-secondary">View all models →</a>
+    {{- end }}
     </div>
   </div>
 </section>
-
-<!-- Interactive Tools Preview -->
-<section class="section">
-  <div class="wrapper">
-    <div class="section-header animate-in">
-      <span class="label">Interactive tools</span>
-      <h2>Don't just read — think</h2>
-      <p>Most mental model sites give you an encyclopedia. ThinkingKit gives you the tools to actually use what you learn.</p>
-    </div>
-
-    <div class="card-grid">
-      {{ range (where .Site.RegularPages "Section" "tools") }}
-      <a href="{{ .Permalink }}" class="card animate-in">
-        <div class="card-icon">{{ with .Params.icon }}{{ . }}{{ else }}⚡{{ end }}</div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Params.description }}</p>
-        {{ with .Params.time_estimate }}<div class="card-meta"><span class="card-tag card-tag--teal">{{ . }}</span></div>{{ end }}
-      </a>
-      {{ end }}
-    </div>
-  </div>
-</section>
-
-<!-- Daily Model -->
-<section class="section">
-  <div class="wrapper">
-    <div style="max-width:640px;margin:0 auto;">
-      <div id="daily-model" class="animate-in" style="background:var(--color-bg-card);border:1px solid var(--color-border-light);border-radius:var(--radius-lg);padding:var(--space-xl);box-shadow:var(--shadow-md);">
-        <span class="label" style="display:block;margin-bottom:var(--space-md);">Model of the day</span>
-        <div id="daily-model-content" style="min-height:80px;">
-          <p style="color:var(--color-ink-muted);font-size:0.88rem;">Loading...</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<script src="/js/models-data.js"></script>
 <script>
-document.addEventListener('DOMContentLoaded', function() {
-  if (typeof MODELS_DATA === 'undefined') return;
-  var today = new Date();
-  var seed = today.getFullYear() * 10000 + (today.getMonth()+1) * 100 + today.getDate();
-  var idx = seed % MODELS_DATA.length;
-  var m = MODELS_DATA[idx];
-  var el = document.getElementById('daily-model-content');
-  if (el && m) {
-    el.innerHTML = '<a href="/models/' + m.s + '/" style="text-decoration:none;color:inherit;display:block;">' +
-      '<div style="display:flex;align-items:flex-start;gap:var(--space-lg);">' +
-        '<span style="font-size:1.6rem;min-width:36px;text-align:center;line-height:1.4;">' + m.i + '</span>' +
-        '<div>' +
-          '<h3 style="margin-top:0;margin-bottom:var(--space-xs);font-size:1.15rem;">' + m.t + '</h3>' +
-          '<p style="font-size:0.92rem;color:var(--color-ink-secondary);margin-bottom:var(--space-sm);line-height:1.6;">' + m.o + '</p>' +
-          '<span style="font-size:0.82rem;color:var(--color-accent);font-weight:600;">Read more &rarr;</span>' +
-        '</div>' +
-      '</div></a>';
-  }
-});
+(function () {
+  var set = document.querySelectorAll('#motd-set [data-motd]');
+  if (!set.length) return;
+  var d = new Date();
+  var day = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+  var pick = day % set.length;
+  set.forEach(function (el, n) { el.hidden = n !== pick; });
+})();
 </script>
 
-<!-- Differentiators -->
-<section class="section" class="section--alt">
-  <div class="wrapper">
-    <div class="section-header animate-in">
-      <span class="label">Why ThinkingKit</span>
-      <h2>What makes this different</h2>
-    </div>
-
-    <div class="feature-grid">
-      <div class="feature-item animate-in">
-        <h3>Free. Forever.</h3>
-        <p>No paywalls, no premium tiers, no gated content. Every model, every tool, every resource — free and open.</p>
-      </div>
-      <div class="feature-item animate-in">
-        <h3>Interactive, not encyclopedic</h3>
-        <p>Other sites describe mental models. ThinkingKit lets you use them — with interactive tools embedded right where you need them.</p>
-      </div>
-      <div class="feature-item animate-in">
-        <h3>Visual explanations</h3>
-        <p>Every model includes a diagram or visual walkthrough. Complex ideas should be seen, not just read about.</p>
-      </div>
-      <div class="feature-item animate-in">
-        <h3>Find the right model</h3>
-        <p>Describe your situation, get matched to the frameworks that fit. No more scrolling through lists hoping something clicks.</p>
-      </div>
-      <div class="feature-item animate-in">
-        <h3>Multi-disciplinary</h3>
-        <p>Models drawn from physics, biology, economics, psychology, systems thinking, military strategy, and more.</p>
-      </div>
-      <div class="feature-item animate-in">
-        <h3>Actionable steps</h3>
-        <p>Every model page includes "how to use it" instructions and "when to use it" guidance — not just theory.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Newsletter -->
+<!-- ================= NEWSLETTER ================= -->
 <section class="section">
-  <div class="wrapper">
-    <div class="section-header animate-in">
-      <span class="label">Stay sharp</span>
-      <h2>One model per week</h2>
-      <p>A free weekly email with one mental model, one real-world example, and one exercise to practice it.</p>
-    </div>
-    <div class="animate-in">
-      {{ partial "newsletter.html" . }}
-    </div>
+  <div class="wrapper animate-in">
+    {{ partial "newsletter.html" . }}
   </div>
 </section>
-
 {{ end }}

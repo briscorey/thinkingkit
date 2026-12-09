@@ -1,24 +1,28 @@
 {{ define "main" }}
-<div class="model-header">
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.description }}<p class="one-liner">{{ . }}</p>{{ end }}
-</div>
-<section class="section">
+{{- $i := 7 }}
+{{- with index site.Data.tk.slugs (path.Base .RelPermalink) }}{{ $i = . }}{{ end }}
+{{- if eq .Section "tools" }}{{ $i = 1 }}{{ else if eq .Section "compare" }}{{ $i = 2 }}{{ else if eq .Section "guides" }}{{ $i = 5 }}{{ else if eq .Section "learn" }}{{ $i = 6 }}{{ else if eq .Section "educators" }}{{ $i = 4 }}{{ end }}
+{{- $c := index site.Data.tk.palette $i }}
+{{ partial "page-hero.html" (dict "page" . "i" $i "glyph" true) }}
+<section class="section" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }};padding-top:var(--space-2xl)">
   <div class="wrapper">
-    {{ .Content }}
-    <div class="card-grid">
-      {{ range .Pages }}
-      <a href="{{ .Permalink }}" class="card animate-in">
-        <div class="card-icon">{{ with .Params.icon }}{{ . }}{{ else }}◆{{ end }}</div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ with .Params.one_liner }}{{ . }}{{ else }}{{ .Params.description }}{{ end }}</p>
-        <div class="card-meta">
-          {{ with .Params.difficulty }}<span class="card-tag">{{ . }}</span>{{ end }}
-          {{ with .Params.disciplines }}{{ range first 1 . }}<span class="card-tag card-tag--teal">{{ . }}</span>{{ end }}{{ end }}
-        </div>
-      </a>
+    {{ with .Content }}<div class="prose" style="margin:0 auto var(--space-2xl)">{{ . }}</div>{{ end }}
+    {{ if eq .Kind "taxonomy" }}
+      <div class="tile-grid">
+      {{ range .Data.Terms.ByCount }}
+        {{ $j := index site.Data.tk.slugs (urlize .Name) | default 0 }}{{ $cc := index site.Data.tk.palette $j }}
+        <a class="topic-tile animate-in" href="{{ .Page.RelPermalink }}" style="--hue:{{ $cc.hex }}">
+          <h3>{{ replace .Page.Title " Mental Models" "" }}</h3>
+          <span class="count">{{ .Count }} models</span>
+          {{ partial "glyph.html" (dict "seed" .Name "i" (mod (add $j 4) 10)) }}
+        </a>
       {{ end }}
-    </div>
+      </div>
+    {{ else if eq .Section "tools" }}
+      <div class="tool-grid tool-grid--light">{{ range .Pages.ByWeight }}{{ partial "tool-card.html" . }}{{ end }}</div>
+    {{ else }}
+      <div class="card-grid">{{ range .Pages }}{{ partial "model-card.html" . }}{{ end }}</div>
+    {{ end }}
   </div>
 </section>
 {{ end }}

@@ -1,0 +1,41 @@
+{{- /*
+  A small generated artwork for any model or tool, so every card has its own picture.
+  Params: seed (string), i (palette slot for the background), class (optional).
+*/ -}}
+{{- $pal := site.Data.tk.palette -}}
+{{- $md := md5 .seed -}}
+{{- $h := int (printf "0x%s" (substr $md 0 7)) -}}
+{{- $h2 := int (printf "0x%s" (substr $md 9 6)) -}}
+{{- $i := .i | default (mod $h 10) -}}
+{{- $c1 := (index $pal $i).hex -}}
+{{- $c2 := (index $pal (mod (add $i (add 3 (mod (div $h 16) 5))) 10)).hex -}}
+{{- $c3 := (index $pal (mod (add $i 6) 10)).hex -}}
+{{- $ink := "#1C1433" -}}{{- $cr := "#FFF7EA" -}}
+{{- $p := mod $h2 8 -}}
+{{- $r := mul 90 (mod (div $h2 64) 4) -}}
+<svg class="glyph {{ .class }}" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect width="100" height="100" fill="{{ $c1 }}"/>
+<g transform="rotate({{ $r }} 50 50)">
+{{- if eq $p 0 }}
+<circle cx="50" cy="50" r="38" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><circle cx="50" cy="50" r="25" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3"/><circle cx="50" cy="50" r="11" fill="{{ $ink }}"/>
+{{- else if eq $p 1 }}
+<polygon points="12,84 50,16 88,84" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3" stroke-linejoin="round"/><polygon points="34,84 50,55 66,84" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3" stroke-linejoin="round"/><circle cx="80" cy="22" r="8" fill="{{ $ink }}"/>
+{{- else if eq $p 2 }}
+{{- range $k, $_ := seq 9 }}{{ $x := add 22 (mul 28 (mod $k 3)) }}{{ $y := add 22 (mul 28 (div $k 3)) }}{{ $on := mod (div $h (index (slice 1 2 4 8 16 32 64 128 256) $k)) 2 }}
+<circle cx="{{ $x }}" cy="{{ $y }}" r="10" fill="{{ if eq $on 1 }}{{ $ink }}{{ else }}{{ $cr }}{{ end }}" stroke="{{ $ink }}" stroke-width="2.5"/>
+{{- end }}
+{{- else if eq $p 3 }}
+<path d="M0 0 H50 A50 50 0 0 1 0 50 Z" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><path d="M100 100 H50 A50 50 0 0 1 100 50 Z" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><path d="M100 0 V50 A50 50 0 0 1 50 0 Z" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3"/><circle cx="28" cy="74" r="12" fill="{{ $ink }}"/>
+{{- else if eq $p 4 }}
+<circle cx="40" cy="44" r="30" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><rect x="18" y="72" width="70" height="12" rx="6" fill="{{ $ink }}"/><circle cx="72" cy="30" r="13" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3"/>
+{{- else if eq $p 5 }}
+<rect x="18" y="18" width="64" height="64" rx="6" transform="rotate(45 50 50)" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><rect x="34" y="34" width="32" height="32" rx="4" transform="rotate(45 50 50)" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3"/><circle cx="50" cy="50" r="6" fill="{{ $ink }}"/>
+{{- else if eq $p 6 }}
+{{- range $k, $_ := seq 4 }}{{ $ht := add 28 (mul 14 (mod (div $h (index (slice 3 7 11 13) $k)) 4)) }}
+<rect x="{{ add 14 (mul $k 19) }}" y="{{ sub 86 $ht }}" width="14" height="{{ $ht }}" rx="7" fill="{{ index (slice $c2 $cr $ink $c3) $k }}" stroke="{{ $ink }}" stroke-width="2.5"/>
+{{- end }}
+{{- else }}
+<path d="M10 80 A40 40 0 0 1 90 80 Z" fill="{{ $c2 }}" stroke="{{ $ink }}" stroke-width="3"/><path d="M26 80 A24 24 0 0 1 74 80 Z" fill="{{ $cr }}" stroke="{{ $ink }}" stroke-width="3"/><path d="M40 80 A10 10 0 0 1 60 80 Z" fill="{{ $ink }}"/><circle cx="82" cy="20" r="7" fill="{{ $c3 }}" stroke="{{ $ink }}" stroke-width="2.5"/>
+{{- end }}
+</g>
+</svg>

@@ -1,9 +1,14 @@
 {{ define "main" }}
-<div class="model-header" data-pagefind-body>
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.description }}<p class="one-liner">{{ . }}</p>{{ end }}
-</div>
-<div class="model-content">
-  {{ .Content }}
-</div>
+{{- $i := partial "color-index.html" . }}
+{{- if eq .Section "compare" }}{{ $i = 2 }}{{ else if eq .Section "guides" }}{{ $i = 5 }}{{ else if eq .Section "learn" }}{{ $i = 6 }}{{ else if eq .Section "educators" }}{{ $i = 4 }}{{ else if eq .Section "" }}{{ $i = 7 }}{{ end }}
+{{- $c := index site.Data.tk.palette $i }}
+<article data-pagefind-body>
+  {{ partial "page-hero.html" (dict "page" . "i" $i "glyph" true) }}
+  <div class="article-wrap {{ if not (gt (len (findRE "<li" .TableOfContents)) 2) }}article-wrap--single{{ end }}" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+    {{ if gt (len (findRE "<li" .TableOfContents)) 2 }}<aside class="toc" aria-label="On this page"><span class="label">On this page</span>{{ .TableOfContents }}</aside>{{ end }}
+  </div>
+</article>
 {{ end }}

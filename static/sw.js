@@ -1,7 +1,6 @@
-const CACHE_NAME = 'thinkingkit-v1';
+const CACHE_NAME = 'thinkingkit-v3';
 const CRITICAL_ASSETS = [
   '/',
-  '/css/main.css',
   '/js/models-data.js',
   '/models/',
   '/tools/',

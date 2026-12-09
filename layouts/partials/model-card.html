@@ -1,0 +1,24 @@
+{{- /* Card for any page. Pass the page as context. */ -}}
+{{- $i := partial "color-index.html" . -}}
+{{- $c := index site.Data.tk.palette $i -}}
+{{- $kicker := "" -}}
+{{- with .Params.disciplines }}{{ $kicker = index . 0 }}{{ else }}{{ with .Params.time_estimate }}{{ $kicker = . }}{{ else }}{{ $kicker = .Section | humanize }}{{ end }}{{ end -}}
+<a href="{{ .RelPermalink }}" class="card animate-in" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}"
+   data-title="{{ lower .Title }} {{ lower (.Params.one_liner | default "") }}"
+   data-disciplines="{{ with .Params.disciplines }}{{ range . }}disc-{{ . | urlize }} {{ end }}{{ end }}"
+   data-difficulty="diff-{{ with .Params.difficulty }}{{ . | urlize }}{{ end }}">
+  <div class="card-art">
+    <span class="card-kicker">{{ $kicker }}</span>
+    {{ partial "glyph.html" (dict "seed" .Title "i" $i) }}
+  </div>
+  <div class="card-body">
+    <h3>{{ .Title }}</h3>
+    <p>{{ with .Params.one_liner }}{{ . }}{{ else }}{{ .Params.description | default .Summary | plainify | truncate 140 }}{{ end }}</p>
+    {{- if or .Params.difficulty .Params.usecases }}
+    <div class="card-meta">
+      {{ with .Params.difficulty }}<span class="card-tag diff-{{ . }}">{{ . }}</span>{{ end }}
+      {{ with .Params.usecases }}{{ range first 1 . }}{{ $u := index site.Data.tk.usecases . | default 7 }}<span class="card-tag pill--ghost pill--dot" style="--hue:{{ (index site.Data.tk.palette $u).hex }}">{{ . }}</span>{{ end }}{{ end }}
+    </div>
+    {{- end }}
+  </div>
+</a>

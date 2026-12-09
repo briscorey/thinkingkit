@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{- $i := mod (add .Weight 12) 10 }}
+{{- $c := index site.Data.tk.palette $i }}
+<article data-pagefind-body>
+  {{ $meta := "" }}{{ with .Params.time_estimate }}{{ $meta = printf `<span class="card-tag">⏱ %s</span><span class="card-tag">Works in your browser</span>` . | safeHTML }}{{ end }}
+  {{ partial "page-hero.html" (dict "page" . "i" $i "glyph" true "meta" $meta) }}
+  <div class="article-wrap article-wrap--wide" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">
+    <div class="prose tool-prose" style="max-width:none">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+{{ end }}

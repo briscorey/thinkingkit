@@ -1,82 +1,64 @@
 {{ define "main" }}
-<div class="model-header">
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.description }}<p class="one-liner">{{ . }}</p>{{ end }}
-</div>
-<section class="section" style="padding-top:0;">
+{{- $pal := site.Data.tk.palette }}
+{{ partial "page-hero.html" (dict "page" . "i" 7 "glyph" true) }}
+<section class="section" style="padding-top:var(--space-lg)">
   <div class="wrapper">
-    <!-- Filter bar -->
-    <div class="filter-bar" id="filter-bar">
-      <button class="filter-btn active" data-filter="all" onclick="filterModels('all',this)">All</button>
-      <span style="width:1px;height:20px;background:var(--color-border);margin:0 var(--space-xs);"></span>
-      {{ $disciplines := slice }}
-      {{ range .Pages }}
-        {{ with .Params.disciplines }}
-          {{ range . }}
-            {{ $disciplines = $disciplines | append . }}
-          {{ end }}
-        {{ end }}
-      {{ end }}
-      {{ $disciplines = $disciplines | uniq | sort }}
-      {{ range $disciplines }}
-      <button class="filter-btn" data-filter="disc-{{ . | urlize }}" onclick="filterModels('disc-{{ . | urlize }}',this)">{{ . }}</button>
-      {{ end }}
-      <span style="width:1px;height:20px;background:var(--color-border);margin:0 var(--space-xs);"></span>
-      <button class="filter-btn" data-filter="diff-foundation" onclick="filterModels('diff-foundation',this)">Foundation</button>
-      <button class="filter-btn" data-filter="diff-intermediate" onclick="filterModels('diff-intermediate',this)">Intermediate</button>
+    <div class="finder">
+      <div class="finder-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1C1433" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <label class="sr-only" for="model-q">Filter models</label>
+        <input id="model-q" type="search" placeholder="Filter {{ len .Pages }} models… try “bias”, “risk” or “Munger”" autocomplete="off">
+      </div>
+      <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter by discipline or level">
+        <button class="filter-btn active" data-filter="all">All</button>
+        {{- range .Site.Taxonomies.disciplines.ByCount }}
+        {{- $c := index $pal (index site.Data.tk.slugs (urlize .Name) | default 0) }}
+        <button class="filter-btn" data-filter="disc-{{ urlize .Name }}" style="--hue:{{ $c.hex }};--hue-soft:{{ $c.soft }}">{{ replace (replace .Page.Title " Mental Models" "") "&" "+" }}</button>
+        {{- end }}
+        <span class="filter-sep"></span>
+        <button class="filter-btn diff-Foundation" data-filter="diff-foundation">Foundation</button>
+        <button class="filter-btn diff-Intermediate" data-filter="diff-intermediate">Intermediate</button>
+        <button class="filter-btn diff-Advanced" data-filter="diff-advanced">Advanced</button>
+      </div>
+      <p class="model-count" id="model-count" aria-live="polite">{{ len .Pages }} models</p>
     </div>
 
-    <!-- Count -->
-    <p id="model-count" style="font-size:0.82rem;color:var(--color-ink-muted);margin-bottom:var(--space-lg);"></p>
-
-    <!-- Card grid -->
     <div class="card-grid" id="model-grid">
-      {{ range .Pages }}
-      <a href="{{ .Permalink }}" class="card animate-in"
-         data-disciplines="{{ with .Params.disciplines }}{{ range . }}disc-{{ . | urlize }} {{ end }}{{ end }}"
-         data-difficulty="diff-{{ with .Params.difficulty }}{{ . | urlize }}{{ end }}">
-        <div class="card-icon">{{ with .Params.icon }}{{ . }}{{ else }}◆{{ end }}</div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Params.one_liner }}</p>
-        <div class="card-meta">
-          {{ with .Params.difficulty }}<span class="card-tag">{{ . }}</span>{{ end }}
-          {{ with .Params.disciplines }}{{ range first 2 . }}<span class="card-tag card-tag--teal">{{ . }}</span>{{ end }}{{ end }}
-        </div>
-      </a>
-      {{ end }}
+      {{ range .Pages }}{{ partial "model-card.html" . }}{{ end }}
+    </div>
+    <div class="empty-state" id="empty-state">
+      <h3>No models match that.</h3>
+      <p>Try a different word, or describe your situation to the <a href="/tools/toolkit-matcher/">Toolkit Matcher</a>.</p>
     </div>
   </div>
 </section>
-
 <script>
-  function filterModels(filter, btn) {
-    // Update active button
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const cards = document.querySelectorAll('#model-grid .card');
-    let visible = 0;
-
-    cards.forEach(card => {
-      if (filter === 'all') {
-        card.style.display = '';
-        visible++;
-      } else {
-        const disciplines = card.dataset.disciplines || '';
-        const difficulty = card.dataset.difficulty || '';
-        const match = disciplines.includes(filter) || difficulty === filter;
-        card.style.display = match ? '' : 'none';
-        if (match) visible++;
-      }
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#model-grid .card'));
+  var q = document.getElementById('model-q');
+  var filter = 'all';
+  function apply() {
+    var term = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (c) {
+      var okF = filter === 'all' || (c.dataset.disciplines || '').split(' ').indexOf(filter) > -1 || c.dataset.difficulty === filter;
+      var okQ = !term || (c.dataset.title || '').indexOf(term) > -1;
+      var show = okF && okQ;
+      c.style.display = show ? '' : 'none';
+      if (show) { shown++; c.classList.add('visible'); }
     });
-
-    document.getElementById('model-count').textContent = visible + ' model' + (visible !== 1 ? 's' : '');
+    document.getElementById('model-count').textContent = shown + ' model' + (shown === 1 ? '' : 's');
+    document.getElementById('empty-state').style.display = shown ? 'none' : 'block';
   }
-
-  // Init count
-  document.addEventListener('DOMContentLoaded', () => {
-    const total = document.querySelectorAll('#model-grid .card').length;
-    document.getElementById('model-count').textContent = total + ' models';
+  document.getElementById('filter-bar').addEventListener('click', function (e) {
+    var b = e.target.closest('.filter-btn'); if (!b) return;
+    document.querySelectorAll('.filter-btn').forEach(function (x) { x.classList.remove('active'); x.setAttribute('aria-pressed', 'false'); });
+    b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
+    filter = b.dataset.filter; apply();
   });
+  q.addEventListener('input', apply);
+  var hash = location.hash.replace('#', '');
+  if (hash) { var hb = document.querySelector('.filter-btn[data-filter="' + hash + '"]'); if (hb) hb.click(); }
+})();
 </script>
 {{ end }}
